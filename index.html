@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Flow</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+     
+        <div class="progress-bar">
+            <div class="step active">Summary</div>
+            <div class="step">Info</div>
+            <div class="step">Address</div>
+            <div class="step">Payment</div>
+            <div class="step">Review</div>
+        </div>
+
+        
+        <section class="card form-step active-step" id="summaryStep">
+
+            <h2>Order Summary</h2>
+
+            <div class="product">
+                <div>
+                    <h3>Headphones</h3>
+                    <p>Quantity: 1</p>
+                </div>
+
+                <div>
+                    <span>$120</span>
+                </div>
+            </div>
+
+            <div class="summary-details">
+                <div>
+                    <span>Subtotal</span>
+                    <span>$120</span>
+                </div>
+
+                <div>
+                    <span>Shipping</span>
+                    <span>$10</span>
+                </div>
+
+                <div>
+                    <span>Tax</span>
+                    <span>$5</span>
+                </div>
+
+                <div class="total">
+                    <span>Total</span>
+                    <span>$135</span>
+                </div>
+            </div>
+
+            <button class="btn next-btn">
+                Continue
+            </button>
+
+        </section>
+
+        
+        <section class="card form-step" id="personalStep">
+
+            <h2>Personal Information</h2>
+
+            <div class="input-group">
+                <label for="fullName">Full Name *</label>
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="John Doe"
+                >
+                <small class="error"></small>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email *</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="john@example.com"
+                >
+                <small class="error"></small>
+            </div>
+
+            <div class="input-group">
+                <label for="phone">Phone Number *</label>
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="+961 70 123 456"
+                >
+                <small class="error"></small>
+            </div>
+
+            <div class="buttons">
+                <button class="btn  prev-btn">
+                    Back
+                </button>
+
+                <button class="btn next-btn">
+                    Continue
+                </button>
+            </div>
+
+        </section>
+
+       
+        <section class="card form-step" id="addressStep">
+
+            <h2>Shipping Address</h2>
+
+            <div class="input-group">
+                <label for="country">Country *</label>
+                <input
+                    type="text"
+                    id="country"
+                    placeholder="Lebanon"
+                >
+                <small class="error"></small>
+            </div>
+
+            <div class="input-group">
+                <label for="city">City *</label>
+                <input
+                    type="text"
+                    id="city"
+                    placeholder="Sidon"
+                >
+                <small class="error"></small>
+            </div>
+
+            <div class="input-group">
+                <label for="address">Street Address *</label>
+                <input
+                    type="text"
+                    id="address"
+                    placeholder="Street Address"
+                >
+                <small class="error"></small>
+            </div>
+
+            <div class="input-group">
+                <label for="postalCode">Postal Code *</label>
+                <input
+                    type="text"
+                    id="postalCode"
+                    placeholder="12565"
+                >
+                <small class="error"></small>
+            </div>
+
+           
+
+            <div class="buttons">
+                <button class="btn  prev-btn">
+                    Back
+                </button>
+
+                <button class="btn next-btn">
+                    Continue
+                </button>
+            </div>
+
+        </section>
+
+        
+        <section class="card form-step" id="paymentStep">
+
+            <h2>Payment Details</h2>
+
+            <div class="input-group">
+                <label for="cardName">Card Holder Name *</label>
+                <input
+                    type="text"
+                    id="cardName"
+                    placeholder="John Doe"
+                >
+                <small class="error"></small>
+            </div>
+
+            <div class="input-group">
+                <label for="cardNumber">Card Number *</label>
+                <input
+                    type="text"
+                    id="cardNumber"
+                    maxlength="19"
+                    placeholder="1234 5678 9012 3456"
+                >
+                <small class="error"></small>
+            </div>
+
+            <div class="row">
+
+                <div class="input-group">
+                    <label for="expiry">Expiry Date *</label>
+                    <input
+                        type="text"
+                        id="expiry"
+                        placeholder="MM/YY"
+                    >
+                    <small class="error"></small>
+                </div>
+
+                <div class="input-group">
+                    <label for="cvv">CVV *</label>
+                    <input
+                        type="password"
+                        id="cvv"
+                        maxlength="3"
+                        placeholder="123"
+                    >
+                    <small class="error"></small>
+                </div>
+
+            </div>
+
+            <div class="buttons">
+                <button class="btn  prev-btn">
+                    Back
+                </button>
+
+                <button class="btn next-btn">
+                    Continue
+                </button>
+            </div>
+
+        </section>
+
+        
+        <section class="card form-step" id="reviewStep">
+
+            <h2>Review Order</h2>
+
+            <div class="review-box">
+
+                <h3>Personal Information</h3>
+
+                <p id="reviewName"></p>
+                <p id="reviewEmail"></p>
+                <p id="reviewPhone"></p>
+
+                <hr>
+
+                <h3>Address</h3>
+
+                <p id="reviewAddress"></p>
+
+                <hr>
+
+                <h3>Payment</h3>
+
+                <p id="reviewCard"></p>
+
+                <hr>
+
+                <h3>Total Amount</h3>
+
+                <strong>$135</strong>
+
+            </div>
+
+            <div class="buttons">
+                <button class="btn  prev-btn">
+                    Back
+                </button>
+
+                <button
+                    class="btn pay-btn"
+                    id="payBtn"
+                >
+                    Pay Now
+                </button>
+            </div>
+
+        </section>
+
+        
+        <section class="card hidden" id="loadingStep">
+
+            <div class="loading-content">
+
+                <div class="spinner"></div>
+
+                <h2>Processing Payment...</h2>
+
+                <p>Please wait.</p>
+
+            </div>
+
+        </section>
+
+        
+        <section class="card hidden success-card" id="successStep">
+
+            <div class="result-content">
+
+                <h1>✓</h1>
+
+                <h2>Payment Successful</h2>
+
+                <p>Your order has been placed successfully.</p>
+
+                <p>Order ID: #123456</p>
+
+                <button class="btn">
+                    Continue Shopping
+                </button>
+
+            </div>
+
+        </section>
+
+        
+        <section class="card hidden failure-card" id="failureStep">
+
+            <div class="result-content">
+
+                <h1>✕</h1>
+
+                <h2>Payment Failed</h2>
+
+                <p>
+                    Something went wrong while processing your payment.
+                </p>
+
+                <button
+                    class="btn retry-btn"
+                    id="retryBtn"
+                >
+                    Try Again
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
