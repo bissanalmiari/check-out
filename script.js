@@ -175,7 +175,7 @@ function fillReview() {
     document.getElementById("phone").value;
 
   document.getElementById("reviewAddress").textContent =
-    `${document.getElementById("street").value},
+    `${document.getElementById("address").value},
      ${document.getElementById("city").value},
      ${document.getElementById("country").value}`;
 
