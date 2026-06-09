@@ -10,31 +10,23 @@
 <body>
 
     <div class="container">
-
-     
-        <div class="progress-bar">
-            <div class="step active">Summary</div>
-            <div class="step">Info</div>
-            <div class="step">Address</div>
-            <div class="step">Payment</div>
-            <div class="step">Review</div>
-        </div>
-
         
         <section class="card form-step active-step" id="summaryStep">
 
             <h2>Order Summary</h2>
 
-            <div class="product">
-                <div>
-                    <h3>Headphones</h3>
-                    <p>Quantity: 1</p>
-                </div>
+           <div class="product">
+    <div class="product-info">
+        <h3>Headphones</h3>
 
-                <div>
-                    <span>$120</span>
-                </div>
-            </div>
+        <div class="quantity">
+            <span>Quantity:</span>
+            <span>1</span>
+        </div>
+    </div>
+
+    <span>$120</span>
+</div>
 
             <div class="summary-details">
                 <div>
@@ -278,6 +270,23 @@
                     Pay Now
                 </button>
             </div>
+            <div class="modal hidden" id="confirmModal">
+                <div class="modal-content">
+                    <h2>Confirm Payment</h2>
+
+                    <p>Are you sure you want to pay <strong>$135</strong>?</p>
+
+                    <div class="modal-buttons">
+                        <button class="btn" id="confirmPaymentBtn">
+                           Confirm
+                        </button>
+
+                        <button class="btn cancel-btn" id="cancelPaymentBtn">
+                          Cancel
+                        </button>
+                    </div>
+                </div>
+            </div>
 
         </section>
 
@@ -301,7 +310,7 @@
 
             <div class="result-content">
 
-                <h1>✓</h1>
+                
 
                 <h2>Payment Successful</h2>
 

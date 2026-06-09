@@ -187,60 +187,57 @@ function fillReview() {
     "**** **** **** " + card.slice(-4);
 }
 
-document
-  .getElementById("cardNumber")
-  .addEventListener("input", function () {
+document.getElementById("cardNumber").addEventListener("input", function () {
 
-    let value = this.value.replace(/\D/g, "");
+  let value = this.value.replace(/\D/g, "");
 
-    value = value.match(/.{1,4}/g)?.join(" ") || "";
+  value = value.match(/.{1,4}/g)?.join(" ") || "";
 
-    this.value = value;
-  });
+  this.value = value;
+});
 
-document
-  .getElementById("payBtn")
-  .addEventListener("click", processPayment);
+const payBtn = document.getElementById("payBtn");
+const confirmModal = document.getElementById("confirmModal");
+const confirmPaymentBtn = document.getElementById("confirmPaymentBtn");
+const cancelPaymentBtn = document.getElementById("cancelPaymentBtn");
 
-document
-  .getElementById("retryBtn")
-  .addEventListener("click", () => {
+payBtn.addEventListener("click", () => {
+  confirmModal.classList.remove("hidden");
+});
 
-    document
-      .getElementById("failureStep")
-      .classList.add("hidden");
+cancelPaymentBtn.addEventListener("click", () => {
+  confirmModal.classList.add("hidden");
+});
 
-    showStep(4);
-  });
+confirmPaymentBtn.addEventListener("click", () => {
+  confirmModal.classList.add("hidden");
+  processPayment();
+});
+
+document.getElementById("retryBtn").addEventListener("click", () => {
+  document.getElementById("failureStep").classList.add("hidden");
+
+  showStep(4);
+});
 
 function processPayment() {
 
-  document
-    .querySelectorAll(".form-step")
-    .forEach(step => {
-      step.classList.remove("active-step");
-    });
+  document.querySelectorAll(".form-step").forEach(step => {
+    step.classList.remove("active-step");
+  });
 
-  document
-    .getElementById("loadingStep")
-    .classList.remove("hidden");
+  document.getElementById("loadingStep").classList.remove("hidden");
 
   setTimeout(() => {
 
-    document
-      .getElementById("loadingStep")
-      .classList.add("hidden");
+    document.getElementById("loadingStep").classList.add("hidden");
 
     const success = Math.random() > 0.3;
 
     if (success) {
-      document
-        .getElementById("successStep")
-        .classList.remove("hidden");
+      document.getElementById("successStep").classList.remove("hidden");
     } else {
-      document
-        .getElementById("failureStep")
-        .classList.remove("hidden");
+      document.getElementById("failureStep").classList.remove("hidden");
     }
 
   }, 2500);
