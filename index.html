@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,26 +8,27 @@
 
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <div class="container">
-        
+
         <section class="card form-step active-step" id="summaryStep">
 
             <h2>Order Summary</h2>
 
-           <div class="product">
-    <div class="product-info">
-        <h3>Headphones</h3>
+            <div class="product">
+                <div class="product-info">
+                    <h3>Headphones</h3>
 
-        <div class="quantity">
-            <span>Quantity:</span>
-            <span>1</span>
-        </div>
-    </div>
+                    <div class="quantity">
+                        <span>Quantity:</span>
+                        <span>1</span>
+                    </div>
+                </div>
 
-    <span>$120</span>
-</div>
+                <span>$120</span>
+            </div>
 
             <div class="summary-details">
                 <div>
@@ -56,38 +58,26 @@
 
         </section>
 
-        
+
         <section class="card form-step" id="personalStep">
 
             <h2>Personal Information</h2>
 
             <div class="input-group">
                 <label for="fullName">Full Name *</label>
-                <input
-                    type="text"
-                    id="fullName"
-                    placeholder="Bissan Al Miari"
-                >
+                <input type="text" id="fullName" placeholder="Bissan Al Miari">
                 <small class="error"></small>
             </div>
 
             <div class="input-group">
                 <label for="email">Email *</label>
-                <input
-                    type="email"
-                    id="email"
-                    placeholder="bissan@example.com"
-                >
+                <input type="email" id="email" placeholder="bissan@example.com">
                 <small class="error"></small>
             </div>
 
             <div class="input-group">
                 <label for="phone">Phone Number *</label>
-                <input
-                    type="tel"
-                    id="phone"
-                    placeholder="+961 70 123 456"
-                >
+                <input type="tel" id="phone" placeholder="+961 70 123 456">
                 <small class="error"></small>
             </div>
 
@@ -103,52 +93,36 @@
 
         </section>
 
-       
+
         <section class="card form-step" id="addressStep">
 
             <h2>Shipping Address</h2>
 
             <div class="input-group">
                 <label for="country">Country *</label>
-                <input
-                    type="text"
-                    id="country"
-                    placeholder="Lebanon"
-                >
+                <input type="text" id="country" placeholder="Lebanon">
                 <small class="error"></small>
             </div>
 
             <div class="input-group">
                 <label for="city">City *</label>
-                <input
-                    type="text"
-                    id="city"
-                    placeholder="Sour"
-                >
+                <input type="text" id="city" placeholder="Sour">
                 <small class="error"></small>
             </div>
 
             <div class="input-group">
                 <label for="address">Street Address *</label>
-                <input
-                    type="text"
-                    id="address"
-                    placeholder="Street Address"
-                >
+                <input type="text" id="address" placeholder="Street Address">
                 <small class="error"></small>
             </div>
 
             <div class="input-group">
                 <label for="postalCode">Postal Code *</label>
-                <input
-                    type="text"
-                    id="postalCode"
-                    placeholder="12565"
-                >
+                <input type="text" id="postalCode" placeholder="12565">
                 <small class="error"></small>
             </div>
 
-           
+
 
             <div class="buttons">
                 <button class="btn  prev-btn">
@@ -162,29 +136,20 @@
 
         </section>
 
-        
+
         <section class="card form-step" id="paymentStep">
 
             <h2>Payment Details</h2>
 
             <div class="input-group">
                 <label for="cardName">Card Holder Name *</label>
-                <input
-                    type="text"
-                    id="cardName"
-                    placeholder="Bissan Al Miari"
-                >
+                <input type="text" id="cardName" placeholder="Bissan Al Miari">
                 <small class="error"></small>
             </div>
 
             <div class="input-group">
                 <label for="cardNumber">Card Number *</label>
-                <input
-                    type="text"
-                    id="cardNumber"
-                    maxlength="19"
-                    placeholder="1234 5678 9012 3456"
-                >
+                <input type="text" id="cardNumber" maxlength="19" placeholder="1234 5678 9012 3456">
                 <small class="error"></small>
             </div>
 
@@ -192,22 +157,13 @@
 
                 <div class="input-group">
                     <label for="expiry">Expiry Date *</label>
-                    <input
-                        type="text"
-                        id="expiry"
-                        placeholder="MM/YY"
-                    >
+                    <input type="text" id="expiry" placeholder="MM/YY">
                     <small class="error"></small>
                 </div>
 
                 <div class="input-group">
                     <label for="cvv">CVV *</label>
-                    <input
-                        type="password"
-                        id="cvv"
-                        maxlength="3"
-                        placeholder="123"
-                    >
+                    <input type="password" id="cvv" maxlength="3" placeholder="123">
                     <small class="error"></small>
                 </div>
 
@@ -225,7 +181,7 @@
 
         </section>
 
-        
+
         <section class="card form-step" id="reviewStep">
 
             <h2>Review Order</h2>
@@ -263,10 +219,7 @@
                     Back
                 </button>
 
-                <button
-                    class="btn pay-btn"
-                    id="payBtn"
-                >
+                <button class="btn pay-btn" id="payBtn">
                     Pay Now
                 </button>
             </div>
@@ -278,11 +231,11 @@
 
                     <div class="modal-buttons">
                         <button class="btn" id="confirmPaymentBtn">
-                           Confirm
+                            Confirm
                         </button>
 
                         <button class="btn cancel-btn" id="cancelPaymentBtn">
-                          Cancel
+                            Cancel
                         </button>
                     </div>
                 </div>
@@ -290,7 +243,7 @@
 
         </section>
 
-        
+
         <section class="card hidden" id="loadingStep">
 
             <div class="loading-content">
@@ -305,12 +258,12 @@
 
         </section>
 
-        
+
         <section class="card hidden success-card" id="successStep">
 
             <div class="result-content">
 
-                
+
 
                 <h2>Payment Successful</h2>
 
@@ -318,13 +271,13 @@
 
                 <p>Order ID: #123456</p>
 
-                
+
 
             </div>
 
         </section>
 
-        
+
         <section class="card hidden failure-card" id="failureStep">
 
             <div class="result-content">
@@ -337,10 +290,7 @@
                     Something went wrong while processing your payment.
                 </p>
 
-                <button
-                    class="btn retry-btn"
-                    id="retryBtn"
-                >
+                <button class="btn retry-btn" id="retryBtn">
                     Try Again
                 </button>
 
@@ -353,4 +303,5 @@
     <script src="script.js"></script>
 
 </body>
+
 </html>

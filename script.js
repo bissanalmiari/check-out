@@ -1,5 +1,5 @@
 const steps = document.querySelectorAll(".form-step");
-const progressSteps = document.querySelectorAll(".step");
+
 
 let currentStep = 0;
 
@@ -34,15 +34,8 @@ function showStep(index) {
 
   steps[index].classList.add("active-step");
 
-  progressSteps.forEach(step => {
-    step.classList.remove("active");
-  });
 
-  for (let i = 0; i <= index; i++) {
-    if (progressSteps[i]) {
-      progressSteps[i].classList.add("active");
-    }
-  }
+ 
 }
 
 function validateStep(step) {
